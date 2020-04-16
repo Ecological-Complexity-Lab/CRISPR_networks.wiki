@@ -33,7 +33,7 @@ plot_grid(Yellowstone$p1, Yellowstone$p2,
 
 ![](plots%20host-spacer-1.png)<!-- -->
 
-## Host-spacr networks
+## Immunity networks
 
 In immunity networks we test for significance by shuffling the values of
 interactions (model `r00_samp`). These are all significantly modular.

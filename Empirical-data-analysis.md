@@ -31,7 +31,7 @@ plot_grid(Yellowstone$p1, Yellowstone$p2,
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
 
-![](figure-gfm/plots%20host-spacer-1.png)<!-- -->
+![](plots%20host-spacer-1.png)<!-- -->
 
 ## Host-spacr networks
 
@@ -51,7 +51,7 @@ plot_grid(Yellowstone$p4, NULL,
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
 
-![](figure-gfm/plots%20immunity-1.png)<!-- -->
+![](plots%20immunity-1.png)<!-- -->
 
 # Phylogenetic analysis
 
@@ -62,7 +62,7 @@ We look for phylogenetic signal in the host-spacer network of the Russia
 plot(tree)
 ```
 
-![](figure-gfm/plot%20tree-1.png)<!-- -->
+![](plot%20tree-1.png)<!-- -->
 
 But not all the strains appear in the tree and in the network.
 
@@ -169,7 +169,7 @@ D_perm %>% group_by(run) %>%
 
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
 
-![](figure-gfm/test_significance_PD_across_modules-1.png)<!-- -->
+![](test_significance_PD_across_modules-1.png)<!-- -->
 
 ``` r
 D_perm %>% group_by(run) %>% 
@@ -205,7 +205,7 @@ D_perm %>%
 
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
 
-![](figure-gfm/test_significance_PD_within_modules-1.png)<!-- -->
+![](test_significance_PD_within_modules-1.png)<!-- -->
 
 ``` r
 D_perm %>% 

@@ -1,4 +1,4 @@
-Empirical data analysis for NEE revision
+Empirical data analysis
 ================
 Shai Pilosof
 April 16, 2020

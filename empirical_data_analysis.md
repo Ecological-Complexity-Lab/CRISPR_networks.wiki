@@ -4,7 +4,7 @@ Shai Pilosof
 April 16, 2020
 
 ``` r
-db <- dbConnect(SQLite(), dbname = '/Users/Shai/GitHub/CRISPR_networks/CRISPR_database_V2.sqlite')
+db <- dbConnect(SQLite(), dbname = '/Users/Shai/GitHub/ecomplab/CRISPR_networks/CRISPR_database_V2.sqlite')
 ```
 
 # Analysis
@@ -12,6 +12,7 @@ db <- dbConnect(SQLite(), dbname = '/Users/Shai/GitHub/CRISPR_networks/CRISPR_da
 We analyze the modular structure of host-spacer networks and the
 weighted-nested structure of immunity networks in three data sets:
 Yellowstone, Pseudomonas with virus cluster 3 and Russia 2010.
+In the figures below the rows correspond to these 3 data sets, respectively.
 
 ## Host-spacr networks
 
@@ -30,7 +31,7 @@ plot_grid(Yellowstone$p1, Yellowstone$p2,
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
 
-![](plots%20host-spacer-1.png)<!-- -->
+![](empirical_data_analysis_files/figure-gfm/plots%20host-spacer-1.png)<!-- -->
 
 ## Host-spacr networks
 
@@ -50,19 +51,18 @@ plot_grid(Yellowstone$p4, NULL,
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
 
-![](plots%20immunity-1.png)<!-- -->
+![](empirical_data_analysis_files/figure-gfm/plots%20immunity-1.png)<!-- -->
 
 # Phylogenetic analysis
 
 We look for phylogenetic signal in the host-spacer network of the Russia
-2010 data set. The
-tree:
+2010 data set. The tree:
 
 ``` r
 plot(tree)
 ```
 
-![](plot%20tree-1.png)<!-- -->
+![](empirical_data_analysis_files/figure-gfm/plot%20tree-1.png)<!-- -->
 
 But not all the strains appear in the tree and in the network.
 
@@ -169,7 +169,7 @@ D_perm %>% group_by(run) %>%
 
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
 
-![](test_significance_PD_across_modules-1.png)<!-- -->
+![](empirical_data_analysis_files/figure-gfm/test_significance_PD_across_modules-1.png)<!-- -->
 
 ``` r
 D_perm %>% group_by(run) %>% 
@@ -205,7 +205,7 @@ D_perm %>%
 
     ## `stat_bin()` using `bins = 30`. Pick better value with `binwidth`.
 
-![](test_significance_PD_within_modules-1.png)<!-- -->
+![](empirical_data_analysis_files/figure-gfm/test_significance_PD_within_modules-1.png)<!-- -->
 
 ``` r
 D_perm %>% 
@@ -221,9 +221,9 @@ D_perm %>%
     ## # A tibble: 5 x 4
     ##       m pvalue Signif    Signif_Bonferroni
     ##   <int>  <dbl> <chr>     <chr>            
-    ## 1     1  0.116 No signal No signal        
-    ## 2     4  0.076 No signal No signal        
-    ## 3     5  0.33  No signal No signal        
+    ## 1     1  0.114 No signal No signal        
+    ## 2     4  0.074 No signal No signal        
+    ## 3     5  0.38  No signal No signal        
     ## 4     6  0     Signal    Signal           
     ## 5    11  0.268 No signal No signal
 
